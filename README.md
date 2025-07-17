@@ -95,8 +95,14 @@ A full-stack multi-user application for managing 4-wheeler vehicle parking using
 
 ```bash
 
+#1. Create virtual environment
+python3 -m venv venv
+source venv/bin/activate
+
 # 1. Install the dependencies
 pip install -r requirements.txt
+cd frontend
+npm install
 
 # 2. Start the backend server
 python3 main.py
